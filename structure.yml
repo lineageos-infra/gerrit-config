@@ -486,6 +486,7 @@ Lineage-Platform-Projects:
   - LineageOS/android_packages_modules_Connectivity
   - LineageOS/android_packages_modules_DnsResolver
   - LineageOS/android_packages_modules_ImsMedia
+  - LineageOS/android_packages_modules_ImsStack
   - LineageOS/android_packages_modules_IntentResolver
   - LineageOS/android_packages_modules_Media
   - LineageOS/android_packages_modules_NetworkStack
