@@ -3727,6 +3727,8 @@ PROJECT-Xiaomi-dipper:
 PROJECT-Xiaomi-earth:
   - LineageOS/android_device_xiaomi_earth
   - LineageOS/android_kernel_xiaomi_earth
+PROJECT-Xiaomi-elish:
+  - LineageOS/android_device_xiaomi_elish
 PROJECT-Xiaomi-enuma:
   - LineageOS/android_device_xiaomi_enuma
 PROJECT-Xiaomi-ferrari:
