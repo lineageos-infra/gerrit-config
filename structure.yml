@@ -627,6 +627,7 @@ Lineage-Platform-Projects:
   - LineageOS/android_vendor_qcom_opensource_dpm
   - LineageOS/android_vendor_qcom_opensource_rcs-service
   - LineageOS/android_vendor_qcom_opensource_time-services
+  - LineageOS/android_vendor_st_opensource_keymaster
   - LineageOS/android_vendor_tmobile_libs_com.tmobile.themes
   - LineageOS/android_vendor_tmobile_providers_ThemeManager
   - LineageOS/AndroidAsync
