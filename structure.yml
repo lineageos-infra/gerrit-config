@@ -2486,9 +2486,11 @@ PROJECT-Mainline-external:
   - LineageOS/android_external_libdisplay-info-upstream
   - LineageOS/android_external_linux-firmware-mainline
   - LineageOS/android_external_lk2nd
+  - LineageOS/android_external_mesa
   - LineageOS/android_external_minigbm-upstream
   - LineageOS/android_external_tinyhal
   - LineageOS/android_external_v4l2_codec2
+  - LineageOS/android_prebuilts_mesa-build-dep
 PROJECT-Mainline-generic:
   - LineageOS/android_device_mainline_generic
   - LineageOS/android_device_mainline_qcom-common
@@ -3686,9 +3688,7 @@ PROJECT-Sony-yukon:
   - LineageOS/android_device_sony_yukon
 PROJECT-Virt-hardware:
   - LineageOS/android_external_grub
-  - LineageOS/android_external_mesa
   - LineageOS/android_prebuilts_bootmgr
-  - LineageOS/android_prebuilts_mesa-build-dep
 PROJECT-Virt-virtio:
   - LineageOS/android_device_virt_vboxware
   - LineageOS/android_device_virt_vboxware_arm64only
