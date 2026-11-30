@@ -128,6 +128,7 @@ PERMISSIONS = {
     "refs/heads/lineage-22.1": {"permissions": PERMISSIONS_READ},
     "refs/heads/lineage-23.1": {"permissions": PERMISSIONS_READ},
 
+    "refs/heads/cm-12.1": {"permissions": PERMISSIONS_ALIVE_LEGACY},
     "refs/heads/cm-14.1": {"permissions": PERMISSIONS_ALIVE_LEGACY},
     "^refs/heads/cm-14.1-caf(-[0-9]{3,4})?": {"permissions": PERMISSIONS_ALIVE_LEGACY},
     "refs/heads/lineage-15.1": {"permissions": PERMISSIONS_ALIVE_LEGACY},
