@@ -609,6 +609,7 @@ Lineage-Platform-Projects:
   - LineageOS/android_system_update_engine
   - LineageOS/android_system_usb
   - LineageOS/android_system_vold
+  - LineageOS/android_system_zygote
   - LineageOS/android_test_sts
   - LineageOS/android_test_vts-testcase_vndk
   - LineageOS/android_tools_apksig
