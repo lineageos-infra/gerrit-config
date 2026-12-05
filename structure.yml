@@ -1834,6 +1834,7 @@ PROJECT-Amlogic-kernel-platform:
   - LineageOS/android_kernel_amlogic_realtek-drivers_8732bu
   - LineageOS/android_kernel_amlogic_realtek-drivers_8733bu
   - LineageOS/android_kernel_amlogic_realtek-drivers_8821cu
+  - LineageOS/android_kernel_amlogic_realtek-drivers_8822bs
   - LineageOS/android_kernel_amlogic_realtek-drivers_8822cs
   - LineageOS/android_kernel_amlogic_realtek-drivers_8822cu
   - LineageOS/android_kernel_amlogic_realtek-drivers_8822es
