@@ -676,6 +676,7 @@ Lineage-Device-Projects:
   - OEM-Mainline
   - OEM-Malata
   - OEM-MediaTek
+  - OEM-Meizu
   - OEM-Moto
   - OEM-Motorola
   - OEM-Nextbit
@@ -1464,6 +1465,9 @@ OEM-Mainline:
   - PROJECT-Mainline-platform
 OEM-MediaTek:
   - PROJECT-MediaTek-hardware
+OEM-Meizu:
+  - PROJECT-Meizu-hardware
+  - PROJECT-Meizu-sm8550
 OEM-Moto:
   - PROJECT-Moto-shamu
 OEM-Motorola:
@@ -2481,6 +2485,13 @@ PROJECT-MediaTek-hardware:
   - LineageOS/android_device_mediatek_sepolicy_vndr
   - LineageOS/android_hardware_mediatek
   - LineageOS/android_packages_apps_MtkFMRadio
+PROJECT-Meizu-hardware:
+  - LineageOS/android_hardware_meizu
+PROJECT-Meizu-sm8550:
+  - LineageOS/android_device_meizu_m2468
+  - LineageOS/android_kernel_meizu_sm8550
+  - LineageOS/android_kernel_meizu_sm8550-devicetrees
+  - LineageOS/android_kernel_meizu_sm8550-modules
 PROJECT-Mirror:
   - LineageOS/mirror
 PROJECT-Mainline-external:
