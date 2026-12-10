@@ -656,6 +656,7 @@ Lineage-Device-Projects:
   - OEM-AYN
   - OEM-BN
   - OEM-BQ
+  - OEM-Brax
   - OEM-Commtiva
   - OEM-Cyanogen
   - OEM-Daylight
@@ -1368,6 +1369,8 @@ OEM-BQ:
   - PROJECT-BQ-msm8939
   - PROJECT-BQ-msm8953
   - PROJECT-BQ-sdm660
+OEM-Brax:
+  - PROJECT-Brax-kyurem
 OEM-Cyanogen:
   - PROJECT-Cyanogen-msm8916
 OEM-Daylight:
@@ -2004,6 +2007,10 @@ PROJECT-BQ-sdm660:
   - LineageOS/android_device_bq_zangya
   - LineageOS/android_device_bq_zangyapro
   - LineageOS/android_kernel_bq_sdm660
+PROJECT-Brax-kyurem:
+  - LineageOS/android_device_brax_kyurem
+  - LineageOS/android_kernel_brax_mt6835
+  - LineageOS/android_kernel_brax_mt6835-modules
 PROJECT-Cyanogen-msm8916:
   - LineageOS/android_device_cyanogen_msm8916-common
   - LineageOS/android_kernel_cyanogen_msm8916
