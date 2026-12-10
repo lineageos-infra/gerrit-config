@@ -1709,6 +1709,7 @@ OEM-Xiaomi:
   - PROJECT-Xiaomi-sm8350
   - PROJECT-Xiaomi-sm8450
   - PROJECT-Xiaomi-sm8550
+  - PROJECT-Xiaomi-sm8650
   - PROJECT-Xiaomi-sm8635
   - PROJECT-Xiaomi-surya
 OEM-Yandex:
@@ -3965,6 +3966,12 @@ PROJECT-Xiaomi-sm8550:
   - LineageOS/android_kernel_xiaomi_sm8550
   - LineageOS/android_kernel_xiaomi_sm8550-devicetrees
   - LineageOS/android_kernel_xiaomi_sm8550-modules
+PROJECT-Xiaomi-sm8550:
+  - LineageOS/android_device_xiaomi_aurore
+  - LineageOS/android_device_xiaomi_sm8650-common
+  - LineageOS/android_kernel_xiaomi_sm8650
+  - LineageOS/android_kernel_xiaomi_sm8650-devicetrees
+  - LineageOS/android_kernel_xiaomi_sm8650-modules
 PROJECT-Xiaomi-sm8635:
   - LineageOS/android_device_xiaomi_peridot
   - LineageOS/android_kernel_xiaomi_sm8635
