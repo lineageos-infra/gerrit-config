@@ -1497,6 +1497,7 @@ OEM-Motorola:
   - PROJECT-Motorola-omap4
   - PROJECT-Motorola-quark
   - PROJECT-Motorola-sdm632
+  - PROJECT-Motorola-sm6125
   - PROJECT-Motorola-sm6150
   - PROJECT-Motorola-sm6225
   - PROJECT-Motorola-sm6375
@@ -2668,6 +2669,10 @@ PROJECT-Motorola-sdm632:
   - LineageOS/android_device_motorola_river
   - LineageOS/android_device_motorola_sdm632-common
   - LineageOS/android_kernel_motorola_sdm632
+PROJECT-Motorola-sm6125:
+  - LineageOS/android_device_motorola_rav
+  - LineageOS/android_device_motorola_sm6125-common
+  - LineageOS/android_kernel_motorola_sm6125
 PROJECT-Motorola-sm6150:
   - LineageOS/android_device_motorola_liber
   - LineageOS/android_device_motorola_odessa
