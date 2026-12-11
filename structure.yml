@@ -1518,6 +1518,7 @@ OEM-Nokia:
 OEM-Nothing:
   - PROJECT-Nothing-Pong
   - PROJECT-Nothing-Spacewar
+  - PROJECT-Nothing-Tetris
   - PROJECT-Nothing-hardware
 OEM-Nubia:
   - PROJECT-Nubia-TP1803
@@ -2792,6 +2793,12 @@ PROJECT-Nothing-Pong:
 PROJECT-Nothing-Spacewar:
   - LineageOS/android_device_nothing_Spacewar
   - LineageOS/android_kernel_nothing_sm7325
+PROJECT-Nothing-Tetris:
+  - LineageOS/android_device_nothing_Tetris
+  - LineageOS/android_device_nothing_Tetris-kernel
+  - LineageOS/android_kernel_nothing_mt6878
+  - LineageOS/android_kernel_nothing_mt6878-device-modules
+  - LineageOS/android_kernel_nothing_mt6878-modules
 PROJECT-Nothing-hardware:
   - LineageOS/android_hardware_nothing
 PROJECT-Nubia-TP1803:
