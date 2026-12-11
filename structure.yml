@@ -2797,7 +2797,6 @@ PROJECT-Nothing-Spacewar:
   - LineageOS/android_kernel_nothing_sm7325
 PROJECT-Nothing-Tetris:
   - LineageOS/android_device_nothing_Tetris
-  - LineageOS/android_device_nothing_Tetris-kernel
   - LineageOS/android_kernel_nothing_mt6878
   - LineageOS/android_kernel_nothing_mt6878-device-modules
   - LineageOS/android_kernel_nothing_mt6878-modules
