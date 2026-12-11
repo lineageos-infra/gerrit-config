@@ -1677,6 +1677,7 @@ OEM-Xelex:
   - PROJECT-Xelex-mt6789
 OEM-Xiaomi:
   - PROJECT-Xiaomi-Violet
+  - PROJECT-Xiaomi-agate
   - PROJECT-Xiaomi-armani
   - PROJECT-Xiaomi-cancro
   - PROJECT-Xiaomi-earth
@@ -3756,6 +3757,9 @@ PROJECT-Xiaomi-apollon:
 PROJECT-Xiaomi-armani:
   - LineageOS/android_device_xiaomi_armani
   - LineageOS/android_kernel_xiaomi_armani
+PROJECT-Xiaomi-agate:
+  - LineageOS/android_device_xiaomi_agate
+  - LineageOS/android_kernel_xiaomi_mt6893
 PROJECT-Xiaomi-cancro:
   - LineageOS/android_device_xiaomi_cancro
   - LineageOS/android_kernel_xiaomi_cancro
