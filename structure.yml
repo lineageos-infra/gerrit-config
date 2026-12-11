@@ -256,6 +256,7 @@ Lineage-Platform-Projects:
   - LineageOS/android_external_robolectric
   - LineageOS/android_external_robolectric-shadows
   - LineageOS/android_external_rsync
+  - LineageOS/android_external_rust_crabbyavif
   - LineageOS/android_external_safe-iop
   - LineageOS/android_external_selinux
   - LineageOS/android_external_sepolicy
