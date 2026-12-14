@@ -1326,6 +1326,7 @@ OEM-Alcatel:
 OEM-Amazon:
   - PROJECT-Amazon-hardware
   - PROJECT-Amazon-hdx
+  - PROJECT-Amazon-mt8168
   - PROJECT-Amazon-mt8169
   - PROJECT-Amazon-mt8188
   - PROJECT-Amazon-omap4
@@ -1757,6 +1758,11 @@ PROJECT-Amazon-hdx:
   - LineageOS/android_device_amazon_hdx-common
   - LineageOS/android_device_amazon_thor
   - LineageOS/android_kernel_amazon_hdx-common
+PROJECT-Amazon-mt8168:
+  - LineageOS/android_device_amazon_mt8168-common
+  - LineageOS/android_device_amazon_onix
+  - LineageOS/android_device_amazon_quartz
+  - LineageOS/android_kernel_amazon_mt8168
 PROJECT-Amazon-mt8169:
   - LineageOS/android_device_amazon_mt8169-common
   - LineageOS/android_device_amazon_raspite
