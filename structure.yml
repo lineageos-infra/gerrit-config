@@ -3234,6 +3234,7 @@ PROJECT-Samsung-a21s:
   - LineageOS/android_device_samsung_a21s
   - LineageOS/android_device_samsung_a21s-common
   - LineageOS/android_kernel_samsung_exynos850
+  - PROJECT-Samsung-m12
 PROJECT-Samsung-a51:
   - LineageOS/android_device_samsung_a51
   - LineageOS/android_device_samsung_f41
@@ -3445,6 +3446,9 @@ PROJECT-Samsung-lt02lte:
 PROJECT-Samsung-lt03lte:
   - LineageOS/android_device_samsung_lt03lte
   - LineageOS/android_kernel_samsung_lt03lte
+PROJECT-Samsung-m12:
+  - LineageOS/android_device_samsung_m12
+  - LineageOS/android_device_samsung_m12-common
 PROJECT-Samsung-m20lte:
   - LineageOS/android_device_samsung_m20lte
   - LineageOS/android_device_samsung_universal7904-common
