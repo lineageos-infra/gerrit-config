@@ -146,6 +146,7 @@ PERMISSIONS = {
     "refs/heads/lineage-22.2": {"permissions": PERMISSIONS_ALIVE},
     "refs/heads/lineage-23.2": {"permissions": PERMISSIONS_ALIVE},
     "refs/heads/lineage-24.0": {"permissions": PERMISSIONS_ALIVE},
+    "refs/heads/lineage-24.2": {"permissions": PERMISSIONS_ALIVE},
 }
 
 if gerrit.replace_project_permissions("Lineage-Platform-Projects", PERMISSIONS):
