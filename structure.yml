@@ -116,6 +116,7 @@ Lineage-Platform-Projects:
   - LineageOS/android_external_google
   - LineageOS/android_external_google-diff-match-patch
   - LineageOS/android_external_google-fonts_google-sans-flex
+  - LineageOS/android_external_google-highway
   - LineageOS/android_external_gson
   - LineageOS/android_external_gtest
   - LineageOS/android_external_guava
@@ -303,6 +304,7 @@ Lineage-Platform-Projects:
   - LineageOS/android_external_wpa_supplicant_8_ti
   - LineageOS/android_external_wpa_supplicant_derp
   - LineageOS/android_external_xmlwriter
+  - LineageOS/android_external_XMP-Toolkit-SDK
   - LineageOS/android_external_xmp_toolkit
   - LineageOS/android_external_yaffs2
   - LineageOS/android_external_zip
