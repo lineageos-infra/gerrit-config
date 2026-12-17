@@ -1572,6 +1572,7 @@ OEM-Oppo:
   - PROJECT-Oppo-common
   - PROJECT-Oppo-msm8939
   - PROJECT-Oppo-msm8974
+  - PROJECT-Oppo-sdm845
   - PROJECT-Oppo-sm8250
 OEM-Osom:
   - PROJECT-Osom-ingot
@@ -3199,6 +3200,9 @@ PROJECT-Oppo-msm8974:
   - LineageOS/android_device_oppo_msm8974-common
   - LineageOS/android_device_oppo_n3
   - LineageOS/android_kernel_oppo_msm8974
+PROJECT-Oppo-sdm845:
+  - LineageOS/android_device_oppo_findx
+  - LineageOS/android_kernel_oppo_sdm845
 PROJECT-Oppo-sm8250:
   - LineageOS/android_device_oppo_OP4A7A
   - LineageOS/android_kernel_oppo_sm8250
