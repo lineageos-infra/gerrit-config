@@ -1475,6 +1475,7 @@ OEM-MediaTek:
   - PROJECT-MediaTek-hardware
 OEM-Meizu:
   - PROJECT-Meizu-hardware
+  - PROJECT-Meizu-sdm845
   - PROJECT-Meizu-sm8550
 OEM-Moto:
   - PROJECT-Moto-shamu
@@ -2513,6 +2514,11 @@ PROJECT-MediaTek-hardware:
   - LineageOS/android_packages_apps_MtkFMRadio
 PROJECT-Meizu-hardware:
   - LineageOS/android_hardware_meizu
+PROJECT-Meizu-sdm845:
+  - LineageOS/android_device_meizu_m1882
+  - LineageOS/android_device_meizu_m1892
+  - LineageOS/android_device_meizu_sdm845-common
+  - LineageOS/android_kernel_meizu_sdm845
 PROJECT-Meizu-sm8550:
   - LineageOS/android_device_meizu_m2468
   - LineageOS/android_kernel_meizu_sm8550
