@@ -2519,6 +2519,7 @@ PROJECT-MediaTek-hardware:
 PROJECT-Meizu-hardware:
   - LineageOS/android_hardware_meizu
 PROJECT-Meizu-sdm845:
+  - LineageOS/android_device_meizu_AR31
   - LineageOS/android_device_meizu_m1882
   - LineageOS/android_device_meizu_m1892
   - LineageOS/android_device_meizu_sdm845-common
