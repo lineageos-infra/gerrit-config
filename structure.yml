@@ -378,8 +378,6 @@ Lineage-Platform-Projects:
   - LineageOS/android_hardware_lineage_libperfmgr
   - LineageOS/android_hardware_lineage_lineagehw
   - LineageOS/android_hardware_lineage_livedisplay
-  - LineageOS/android_hardware_marvell_bt
-  - LineageOS/android_hardware_marvell_wlan
   - LineageOS/android_hardware_nvidia_audio
   - LineageOS/android_hardware_nvidia_tegra124
   - LineageOS/android_hardware_nxp_nfc
@@ -680,6 +678,7 @@ Lineage-Device-Projects:
   - OEM-Lenovo
   - OEM-Mainline
   - OEM-Malata
+  - OEM-Marvell
   - OEM-MediaTek
   - OEM-Meizu
   - OEM-Moto
@@ -1471,6 +1470,8 @@ OEM-Mainline:
   - PROJECT-Mainline-hardware-ext
   - PROJECT-Mainline-hardware
   - PROJECT-Mainline-platform
+OEM-Marvell:
+  - PROJECT-Marvell-hardware
 OEM-MediaTek:
   - PROJECT-MediaTek-hardware
 OEM-Meizu:
@@ -2507,6 +2508,9 @@ PROJECT-Lineage-recovery:
   - LineageOS/android_external_gptfdisk
 PROJECT-Lineage-telephony:
   - LineageOS/android_hardware_lineage_telephony
+PROJECT-Marvell-hardware:
+  - LineageOS/android_hardware_marvell_bt
+  - LineageOS/android_hardware_marvell_wlan
 PROJECT-MediaTek-hardware:
   - LineageOS/android_device_mediatek_sepolicy
   - LineageOS/android_device_mediatek_sepolicy_vndr
