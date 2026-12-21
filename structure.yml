@@ -3829,6 +3829,8 @@ PROJECT-Xiaomi-hardware:
 PROJECT-Xiaomi-ido:
   - LineageOS/android_device_xiaomi_ido
   - LineageOS/android_kernel_xiaomi_msm8916
+PROJECT-Xiaomi-ishtar:
+  - LineageOS/android_device_xiaomi_ishtar
 PROJECT-Xiaomi-jason:
   - LineageOS/android_device_xiaomi_jason
   - LineageOS/android_kernel_xiaomi_jason
@@ -4020,6 +4022,7 @@ PROJECT-Xiaomi-sm8550:
   - LineageOS/android_kernel_xiaomi_sm8550
   - LineageOS/android_kernel_xiaomi_sm8550-devicetrees
   - LineageOS/android_kernel_xiaomi_sm8550-modules
+  - PROJECT-Xiaomi-ishtar
 PROJECT-Xiaomi-sm8650:
   - LineageOS/android_device_xiaomi_aurore
   - LineageOS/android_device_xiaomi_sm8650-common
