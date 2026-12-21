@@ -3141,10 +3141,13 @@ PROJECT-Oneplus-sm8350:
   - LineageOS/android_kernel_oneplus_sm8350
 PROJECT-Oneplus-sm8450:
   - LineageOS/android_device_oneplus_ovaltine
+  - LineageOS/android_device_realme_senna
+  - LineageOS/android_device_realme_senna-jr
   - LineageOS/android_device_oneplus_sm8450-common
   - LineageOS/android_kernel_oneplus_sm8450
   - LineageOS/android_kernel_oneplus_sm8450-devicetrees
   - LineageOS/android_kernel_oneplus_sm8450-modules
+  - LineageOS/android_kernel_oneplus_sm8450-modules-oplus
 PROJECT-Oneplus-sm8550:
   - LineageOS/android_device_oneplus_aston
   - LineageOS/android_device_oneplus_astonc
