@@ -2538,6 +2538,7 @@ PROJECT-Mainline-external:
   - LineageOS/android_external_ffmpeg
   - LineageOS/android_external_ffmpeg_codec2
   - LineageOS/android_external_libdisplay-info-upstream
+  - LineageOS/android_external_libdrm-upstream
   - LineageOS/android_external_linux-firmware-mainline
   - LineageOS/android_external_lk2nd
   - LineageOS/android_external_mesa
