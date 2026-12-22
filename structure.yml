@@ -1693,6 +1693,7 @@ OEM-Xiaomi:
   - PROJECT-Xiaomi-agate
   - PROJECT-Xiaomi-armani
   - PROJECT-Xiaomi-cancro
+  - PROJECT-Xiaomi-duchamp
   - PROJECT-Xiaomi-earth
   - PROJECT-Xiaomi-ferrari
   - PROJECT-Xiaomi-gale
@@ -3912,6 +3913,13 @@ PROJECT-Xiaomi-mt6895:
   - LineageOS/android_device_xiaomi_xaga
   - LineageOS/android_device_xiaomi_mt6895-common
   - LineageOS/android_kernel_xiaomi_mt6895
+PROJECT-Xiaomi-duchamp:
+  - LineageOS/android_device_xiaomi_duchamp
+  - LineageOS/android_device_xiaomi_duchamp-kernels
+  - LineageOS/android_kernel_xiaomi_mt6897
+  - LineageOS/android_kernel_xiaomi_duchamp_manifest
+  - LineageOS/android_kernel_xiaomi_duchamp-mediatek_modules
+  - LineageOS/android_kernel_xiaomi_duchamp-modules
 PROJECT-Xiaomi-onclite:
   - LineageOS/android_device_xiaomi_onclite
   - LineageOS/android_kernel_xiaomi_onclite
