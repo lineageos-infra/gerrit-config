@@ -1899,7 +1899,7 @@ PROJECT-Anbernic-hardware:
   - LineageOS/android_hardware_anbernic
 PROJECT-Anbernic-sg6275p:
   - LineageOS/android_device_anbernic_sg6275p-common
-  - LineageOS/android_device_anbernic_RRGDDS
+  - LineageOS/android_device_anbernic_RGDDS
   - LineageOS/android_kernel_anbernic_sg6275p
   - LineageOS/android_kernel_anbernic_sg6275p-devicetrees
   - LineageOS/android_kernel_anbernic_sg6275p-modules
