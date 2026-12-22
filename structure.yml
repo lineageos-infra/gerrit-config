@@ -652,6 +652,7 @@ Lineage-Device-Projects:
   - OEM-Alcatel
   - OEM-Amazon
   - OEM-Amlogic
+  - OEM-Anbernic
   - OEM-Apple
   - OEM-Ark
   - OEM-Asus
@@ -1338,6 +1339,9 @@ OEM-Amlogic:
   - PROJECT-Amlogic-hardware
   - PROJECT-Amlogic-kernel-platform
   - PROJECT-Amlogic-ne
+OEM-Anbernic:
+  - PROJECT-Anbernic-hardware
+  - PROJECT-Anbernic-sg6275p
 OEM-Apple:
   - PROJECT-Apple-snowcastle
 OEM-Ark:
@@ -1891,6 +1895,14 @@ PROJECT-Amlogic-ne:
   - LineageOS/android_device_xiaomi_jaws
   - LineageOS/android_hardware_amlogic_kernel-modules_media-5.4
   - LineageOS/android_kernel_amlogic_linux-5.4
+PROJECT-Anbernic-hardware:
+  - LineageOS/android_hardware_anbernic
+PROJECT-Anbernic-sg6275p:
+  - LineageOS/android_device_anbernic_sg6275p-common
+  - LineageOS/android_device_anbernic_RRGDDS
+  - LineageOS/android_kernel_anbernic_sg6275p
+  - LineageOS/android_kernel_anbernic_sg6275p-devicetrees
+  - LineageOS/android_kernel_anbernic_sg6275p-modules
 PROJECT-Apple-snowcastle:
   - LineageOS/android_device_apple_snowcastle
 PROJECT-Ark-peach:
