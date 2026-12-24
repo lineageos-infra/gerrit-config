@@ -1519,6 +1519,7 @@ OEM-Motorola:
   - PROJECT-Motorola-sm8250
   - PROJECT-Motorola-sm8475
   - PROJECT-Motorola-sm8550
+  - PROJECT-Motorola-sm8650
   - PROJECT-Motorola-sm8750
 OEM-Nextbit:
   - PROJECT-Nextbit-ether
@@ -2800,6 +2801,12 @@ PROJECT-Motorola-sm8550:
   - LineageOS/android_kernel_motorola_sm8550
   - LineageOS/android_kernel_motorola_sm8550-devicetrees
   - LineageOS/android_kernel_motorola_sm8550-modules
+PROJECT-Motorola-sm8650:
+  - LineageOS/android_device_motorola_arcfox
+  - LineageOS/android_device_motorola_sm8650-common
+  - LineageOS/android_kernel_motorola_sm8650
+  - LineageOS/android_kernel_motorola_sm8650-devicetrees
+  - LineageOS/android_kernel_motorola_sm8650-modules
 PROJECT-Motorola-sm8750:
   - LineageOS/android_device_motorola_roadstr
   - LineageOS/android_device_motorola_sm8750-common
