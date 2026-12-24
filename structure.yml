@@ -1957,7 +1957,9 @@ PROJECT-Asus-tf701t:
   - LineageOS/android_device_asus_tf701t
   - LineageOS/android_kernel_asus_tf701t
 PROJECT-Asus-z5:
+  - LineageOS/android_device_asus_Z01QD
   - LineageOS/android_device_asus_Z01R
+  - LineageOS/android_device_asus_sdm845-common
   - LineageOS/android_kernel_asus_sdm845
 PROJECT-Asus-zenfone2_intel:
   - LineageOS/android_device_asus_Z008
