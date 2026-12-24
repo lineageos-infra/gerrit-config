@@ -722,6 +722,7 @@ Lineage-Device-Projects:
   - OEM-qcom
   - OEM-ti
   - PROJECT-Lineage-car
+  - PROJECT-Lineage-handheld
   - PROJECT-android-tv
 Lineage-Unmaintained-Projects:
   - LineageOS/AR6kSDK.3.1
@@ -2514,6 +2515,8 @@ PROJECT-Lineage-car:
   - LineageOS/android_packages_services_Car
 PROJECT-Lineage-extract:
   - LineageOS/android_tools_extract-utils
+PROJECT-Lineage-handheld:
+  - LineageOS/android_device_lineage_handheld
 PROJECT-Lineage-recovery:
   - LineageOS/android_bootable_deprecated-ota
   - LineageOS/android_bootable_recovery
