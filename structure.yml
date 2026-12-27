@@ -378,6 +378,7 @@ Lineage-Platform-Projects:
   - LineageOS/android_hardware_lineage_libperfmgr
   - LineageOS/android_hardware_lineage_lineagehw
   - LineageOS/android_hardware_lineage_livedisplay
+  - LineageOS/android_hardware_lineage_wfd
   - LineageOS/android_hardware_nvidia_audio
   - LineageOS/android_hardware_nvidia_tegra124
   - LineageOS/android_hardware_nxp_nfc
